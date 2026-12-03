@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Producto Final — Pedagogía UVP Tehuacán
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
